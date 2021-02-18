@@ -21,7 +21,7 @@
 # Index
 
 - **Project and System**:
-    + [Goals]() `TO- `
+    + [Goals](https://github.com/brunolcarli/Ark/wiki/Goals)
     + [System architecture]() `TO DO`
     + [Techs](https://github.com/brunolcarli/Ark/network/dependencies)
     + [Commands reference]() `TO DO`
