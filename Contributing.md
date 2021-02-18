@@ -15,7 +15,7 @@ Hello there, if you are reading this then you might be interested in contribute 
 
 ## Clone the project
 
-First of all, clone the project to your machine and run it following the guide on [readme page](https://github.com/brunolcarli/Ark/blob/master/README.md). Your contribution can be in the following forms:
+First of all, fork and clone the project to your machine and run it following the guide on [readme page](https://github.com/brunolcarli/Ark/blob/master/README.md). Your contribution can be in the following forms:
 
 - By adding new features;
 - By improving the already existing features;
