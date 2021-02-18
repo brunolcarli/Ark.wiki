@@ -1,0 +1,49 @@
+<!-- ############################################################################# -->
+<!--                                  Header                                         -->
+<!-- ############################################################################# -->
+
+<table align="center"><tr><td align="center" width="9999">
+<img src="https://i.ibb.co/6mv1MWx/SS1-normal.png" align="center" width="200" alt="Project icon">
+
+
+# ARK: SpaceX data Discord Bot
+
+## Guides and docs
+
+</td></tr>
+
+</table>
+
+<!-- ############################################################################# -->
+<!--                                  Index                                        -->
+<!-- ############################################################################# -->
+
+# Index
+
+- **Project and System**:
+    + [Goals]() `TO- `
+    + [System architecture]() `TO DO`
+    + [Techs](https://github.com/brunolcarli/Ark/network/dependencies)
+    + [Commands reference]() `TO DO`
+- **Tutorials**:
+    + [Noob guide: Usage]() `TO DO`
+    + [Noob guide: Running on local machine]() `TO DO`
+
+- [Contributing]() `TO DO`
+- [References]() `TO DO`
+
+
+
+<!-- ############################################################################# -->
+<!--                                  Footer                                       -->
+<!-- ############################################################################# -->
+
+<table align="center"><tr><td align="center" width="9999">
+
+*2020/2021 - ARK Project*
+
+This is an Open Source Project from and to all the community.
+
+</td></tr>
+
+</table>
