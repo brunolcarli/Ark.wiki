@@ -4,17 +4,17 @@ There is and external GraphQL API which exposes data from SpaceX events, such as
 
 The bot will implement commands that execute a GraphQL query on the API, get the data, parse the data end deliver in a formatted embed to the requesting user on a discord server. The commands to be implemented is the same as the available queries on the mentioned endpoint, so the bot should be able to return information about:
 
-- Capsules
-- Company
+- Capsules    ✅ 
+- Company     ✅ 
 - Cores
 - Dragons
-- Histories
+- Histories   ✅ 
 - Landpads
 - Launches
 - Launchpads
-- Missions
+- Missions    ✅ 
 - Payloads
-- Rockets
+- Rockets     ✅ 
 - Ships
 
 Also, this is an Open Source and nonprofit project, so no one gets any coin for that, all we want is to build a cool bot, practice technical knowledge and spread public information.
