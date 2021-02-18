@@ -24,7 +24,7 @@
     + [Goals](https://github.com/brunolcarli/Ark/wiki/Goals)
     + [System architecture](https://github.com/brunolcarli/Ark/wiki/System-architecture)
     + [Techs](https://github.com/brunolcarli/Ark/network/dependencies)
-    + [Commands reference]() `TO DO`
+    + [Commands reference](https://github.com/brunolcarli/Ark/wiki/Command-reference)
 - **Tutorials**:
     + [Noob guide: Usage]() `TO DO`
     + [Noob guide: Running on local machine]() `TO DO`
