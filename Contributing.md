@@ -109,7 +109,7 @@ Example:
 
 Suppose i just added a new command that list the `missions` query:
 
-`$ git commit -m "ADD missions command"
+`$ git commit -m "ADD missions command"`
 
 
 **Versioning**
@@ -158,7 +158,7 @@ $ git add  .bumpversion.cfg README.md ark/settings.py
 The commit with **CHANGE** prefix:
 
 ```
-git commit -m "CHANGE version"
+$ git commit -m "CHANGE version"
 ```
 
 **Pushing and Pull Request**
@@ -166,8 +166,8 @@ git commit -m "CHANGE version"
 Once again, be sure of pull the master branch before requests a merge of your branch.
 
 ```
-git pull origin master
-git push
+$ git pull origin master
+$ git push
 ```
 
 The through the Github you may open a Pull Request. I will be waiting for it! :)
