@@ -29,7 +29,7 @@
     + [Noob guide: Usage]() `TO DO`
     + [Noob guide: Running on local machine]() `TO DO`
 
-- [Contributing]() `TO DO`
+- [Contributing](https://github.com/brunolcarli/Ark/wiki/Contributing)
 - [References](https://github.com/brunolcarli/Ark/wiki/References)
 
 
