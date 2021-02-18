@@ -24,7 +24,7 @@ First of all, fork and clone the project to your machine and run it following th
 
 ### A brief review of what the bot does
 
-In short terms, the bot is jus a client interface which sends a POST data to the url `https://api.spacex.land/graphql/`. If you access this endpoint through web browser you will find a screen which on its left side shows a list of check-buttons, these are the **queries** the API makes available. If you check the buttons, automatically it will generate the query code on the middle screen (you can write manually the queries here too). When you run the query by clicking on the run/play button, the response will return on a **json** format on the right side of the screen.
+In short terms, the bot is just a client interface which sends a POST data to the url `https://api.spacex.land/graphql/`. If you access this endpoint through web browser you will find a screen which on its left side shows a list of check-buttons, these are the **queries** the API makes available. If you check the buttons, automatically it will generate the query code on the middle screen (you can write manually the queries here too). When you run the query by clicking on the run/play button, the response will return on a **json** format on the right side of the screen.
 
 ![](https://i.ibb.co/7GsTPMm/Captura-de-Tela-2021-02-17-a-s-22-45-01.png)
 
