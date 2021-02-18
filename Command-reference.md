@@ -33,4 +33,4 @@ List SpaceX capsules IDs
 
 Get information about a specific capsule. You must insert a capsule ID as parameter.
 
-![capsule[(https://i.ibb.co/N2K7Zjx/Captura-de-Tela-2021-02-18-a-s-18-50-46.png)
+![capsule](https://i.ibb.co/N2K7Zjx/Captura-de-Tela-2021-02-18-a-s-18-50-46.png)
