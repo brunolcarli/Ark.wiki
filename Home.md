@@ -30,7 +30,7 @@
     + [Noob guide: Running on local machine]() `TO DO`
 
 - [Contributing]() `TO DO`
-- [References]() `TO DO`
+- [References](https://github.com/brunolcarli/Ark/wiki/References)
 
 
 
