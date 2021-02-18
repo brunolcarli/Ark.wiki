@@ -7,4 +7,4 @@
 
 ## Contributing page scroll picture
 
-- Available at: https://opengameart.org/content/scrolls-2
+- Available at: https://opengameart.org/content/scrolls-2 (2021-02-18)
