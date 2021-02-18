@@ -171,3 +171,7 @@ $ git push
 ```
 
 The through the Github you may open a Pull Request. I will be waiting for it! :)
+
+Any questions feel free to join our discord server: https://discord.gg/kmSxzWG
+
+:)
