@@ -37,3 +37,21 @@ List SpaceX capsules IDs
 Get information about a specific capsule. You must insert a capsule ID as parameter.
 
 ![capsule](https://i.ibb.co/N2K7Zjx/Captura-de-Tela-2021-02-18-a-s-18-50-46.png)
+
+<hr />
+
+
+### missions
+
+List SpaceX mission IDs.
+
+![missions](https://i.ibb.co/PhN9j0S/Captura-de-Tela-2021-02-18-a-s-19-01-22.png)
+
+<hr />
+
+
+### mission
+
+Get information about a specific SpaceX mission. You must insert an mission ID as parameter.
+
+![mission](https://i.ibb.co/xjm3X3S/Captura-de-Tela-2021-02-18-a-s-19-01-27.png)
