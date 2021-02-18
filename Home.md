@@ -22,7 +22,7 @@
 
 - **Project and System**:
     + [Goals](https://github.com/brunolcarli/Ark/wiki/Goals)
-    + [System architecture]() `TO DO`
+    + [System architecture](https://github.com/brunolcarli/Ark/wiki/System-architecture)
     + [Techs](https://github.com/brunolcarli/Ark/network/dependencies)
     + [Commands reference]() `TO DO`
 - **Tutorials**:
