@@ -3,6 +3,8 @@ Hello there, in this page you will find information reference about the availabl
 ## Quick index
 
 - [version](https://github.com/brunolcarli/Ark/wiki/Command-reference#version)
+- [capsules](https://github.com/brunolcarli/Ark/wiki/Command-reference#capsules)
+- []()
 
 
 ### Prefix
