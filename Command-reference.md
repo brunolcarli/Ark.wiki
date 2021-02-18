@@ -4,6 +4,7 @@ Hello there, in this page you will find information reference about the availabl
 
 - [version](https://github.com/brunolcarli/Ark/wiki/Command-reference#version)
 - [capsules](https://github.com/brunolcarli/Ark/wiki/Command-reference#capsules)
+- [capsule](https://github.com/brunolcarli/Ark/wiki/Command-reference#capsule)
 - []()
 
 
