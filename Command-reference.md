@@ -7,7 +7,11 @@ Hello there, in this page you will find information reference about the availabl
 - [capsule](https://github.com/brunolcarli/Ark/wiki/Command-reference#capsule)
 - [missions](https://github.com/brunolcarli/Ark/wiki/Command-reference#missions)
 - [mission](https://github.com/brunolcarli/Ark/wiki/Command-reference#mission)
-- []()
+- [company](https://github.com/brunolcarli/Ark/wiki/Command-reference#company)
+- [histories](https://github.com/brunolcarli/Ark/wiki/Command-reference#histories)
+- [history](https://github.com/brunolcarli/Ark/wiki/Command-reference#history)
+- [rockets](https://github.com/brunolcarli/Ark/wiki/Command-reference#rockets)
+- [rocket](https://github.com/brunolcarli/Ark/wiki/Command-reference#rocket)
 
 
 ### Prefix
@@ -57,3 +61,50 @@ List SpaceX mission IDs.
 Get information about a specific SpaceX mission. You must insert an mission ID as parameter.
 
 ![mission](https://i.ibb.co/xjm3X3S/Captura-de-Tela-2021-02-18-a-s-19-01-27.png)
+
+<hr />
+
+
+### company
+
+Show company information
+
+![company](https://i.ibb.co/x3Cc9VP/Captura-de-Tela-2021-02-18-a-s-19-06-05.png)
+
+<hr />
+
+### histories
+
+List SpaceX history IDs
+
+![histories](https://i.ibb.co/fG3mkFL/Captura-de-Tela-2021-02-18-a-s-19-06-23.png)
+
+<hr />
+
+
+### history
+
+Show information on a specific history. This command require an ID as input parameter.
+
+![history](https://i.ibb.co/1s86hkt/Captura-de-Tela-2021-02-18-a-s-19-06-41.png)
+
+<hr />
+
+
+### rockets
+
+List SpaceX rocket IDs
+
+![rockets](https://i.ibb.co/HKtmRYM/Captura-de-Tela-2021-02-18-a-s-19-06-51.png)
+
+
+<hr />
+
+
+### rocket
+
+Show information on a specific SpaceX rocket. This command require an ID as input parameter.
+
+![rocket](https://i.ibb.co/bbCkWMt/Captura-de-Tela-2021-02-18-a-s-19-07-05.png)
+
+<hr />
