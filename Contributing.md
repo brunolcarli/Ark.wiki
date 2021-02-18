@@ -13,6 +13,15 @@ Project contribution guidelines
 
 Hello there, if you are reading this then you might be interested in contribute to the project. This is an open source project and im will be very happy to receive your contribution, so together we can improve the bot quality and  performance. So, for standardization reasons i will be describing some aspects of how to contribute with this project.
 
+## Clone the project
+
+First of all, clone the project to your machine and run it following the guide on [readme page](https://github.com/brunolcarli/Ark/blob/master/README.md). Your contribution can be in the following forms:
+
+- By adding new features;
+- By improving the already existing features;
+- By improving the code performance and readability based on good practices;
+
+
 ### A brief review of what the bot does
 
 In short terms, the bot is jus a client interface which sends a POST data to the url `https://api.spacex.land/graphql/`. If you access this endpoint through web browser you will find a screen which on its left side shows a list of check-buttons, these are the **queries** the API makes available. If you check the buttons, automatically it will generate the query code on the middle screen (you can write manually the queries here too). When you run the query by clicking on the run/play button, the response will return on a **json** format on the right side of the screen.
