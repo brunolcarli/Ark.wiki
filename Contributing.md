@@ -172,14 +172,7 @@ $ git commit -m "CHANGE version"
 
 **Pushing and Pull Request**
 
-Once again, be sure of pull the master branch before requests a merge of your branch.
-
-```
-$ git pull origin master
-$ git push
-```
-
-Then, through the Github you may open a Pull Request. **Always point your Pull Request to the branch develop.** I will be waiting for it! :)
+Be sure to fetch the remote original upstream before pushing your changes. Push your changes to your fork and open the Pull Request. **Always point your Pull Request to the branch develop.** I will be waiting for it! :)
 
 Any questions feel free to join our discord server: https://discord.gg/kmSxzWG
 
